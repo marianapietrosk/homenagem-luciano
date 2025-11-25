@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Homenagem a Luciano Andrade</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      font-family: 'Times New Roman', serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+      position: relative;
+    }
+
+    .stars {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    .star {
+      position: absolute;
+      background: #fff;
+      border-radius: 50%;
+      animation: twinkle 2s infinite ease-in-out;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #000;
+      padding: 20px 40px;
+      border-bottom: 1px solid #333;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      color: #fff;
+      letter-spacing: 8px;
+      text-shadow: 0 0 10px #fff, 0 0 20px #fff;
+      font-family: 'Dancing Script', cursive;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 140px 20px 60px;
+    }
+
+    .section {
+      margin-bottom: 60px;
+      padding: 30px;
+      background: transparent;
+      opacity: 0;
+      animation: fadeIn 1.5s ease-in-out forwards;
+    }
+
+    .section:nth-child(1) { animation-delay: 0.5s; }
+    .section:nth-child(2) { animation-delay: 1s; }
+    .section:nth-child(3) { animation-delay: 1.5s; }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    .section h2 {
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 20px;
+      color: #fff;
+      text-shadow: 0 0 10px #fff, 0 0 25px #fff;
+      font-family: 'Dancing Script', cursive;
+    }
+
+    .section p {
+      font-size: 1.2rem;
+      text-align: justify;
+      color: #ccc;
+      text-shadow: 0 0 3px #fff;
+    }
+
+    .photo-frame {
+      width: 330px;
+      height: 360px;
+      margin: 40px auto;
+      border: 4px solid #fff;
+      border-radius: 10px;
+      padding: 10px;
+      background: rgba(0, 0, 0, 0.4);
+      box-shadow: 0 0 15px #fff, 0 0 30px #fff;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 1.8rem; }
+      .section h2 { font-size: 2.1rem; }
+      .photo-frame { width: 280px; height: 310px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="stars">
+   
+  </div>
+
+  <header>
+    <h1>Luciano Andrade</h1>
+  </header>
+
+  <main class="container">
+
+ 
+    <section class="section">
+      <h2>Uma Homenagem ao Mestre</h2>
+
+      <p>
+        Luciano, esta homenagem é um gesto simples diante da grandeza do seu trabalho.
+        Sua competência, dedicação e amor pela profissão vão muito além do que se espera
+        de um professor. Você transforma conhecimento em inspiração, desafios em oportunidades
+        e a sala de aula em um verdadeiro espaço de crescimento.
+      </p>
+
+      <p>
+        Obrigado por exercer sua missão com tanta maestria, humanidade e compromisso.
+        Sua forma de ensinar deixa marcas profundas — não apenas na memória, mas na vida
+        de todos aqueles que tiveram o privilégio de aprender com você.
+      </p>
+
+      <p>
+        Que esta homenagem reflita, ainda que de forma simples, o imenso respeito e a
+        admiração que você conquista a cada dia.
+      </p>
+    </section>
+
+    <div class="photo-frame">
+      <img src="luciano.jpg" alt="Foto de Luciano Andrade">
+    </div>
+
+    <section class="section">
+      <h2>Profissionalismo no Desenvolvimento de Sistemas</h2>
+
+      <p>
+        No curso de Desenvolvimento de Sistemas, Luciano demonstra um nível de profissionalismo
+        que inspira todos ao redor. Sua capacidade de transformar conteúdos complexos em
+        explicações claras e acessíveis revela não apenas conhecimento técnico, mas uma verdadeira
+        paixão pelo que faz.
+      </p>
+
+      <p>
+        Sua postura ética, sua paciência e sua habilidade em conduzir a turma com equilíbrio
+        fazem dele uma referência dentro e fora da sala de aula. Ele não ensina apenas a programar,
+        mas a pensar, resolver problemas e acreditar na própria capacidade.
+      </p>
+
+      <p>
+        No universo da tecnologia — sempre em constante mudança — Luciano se mantém firme,
+        atualizado e comprometido com o crescimento de cada aluno. Seu impacto vai além do
+        conteúdo: ele forma profissionais, mas também forma pessoas.
+      </p>
+    </section>
+
+  </main>
+
+</body>
+</html>
